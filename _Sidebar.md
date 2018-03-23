@@ -1,4 +1,4 @@
-* [简介](https://github.com/Gh0u1L5/WechatSpellbook/wiki/简介)
+* [简介](https://github.com/Gh0u1L5/WechatSpellbook/wiki/Home)
 * [快速上手](https://github.com/Gh0u1L5/WechatSpellbook/wiki/快速上手)
 * 教程
   - [Plugin架构与使用](https://github.com/Gh0u1L5/WechatSpellbook/wiki/Plugin架构与使用)
