@@ -1,12 +1,12 @@
-* 简介
-* 快速上手
+* [简介](https://github.com/Gh0u1L5/WechatSpellbook/wiki/简介)
+* [快速上手](https://github.com/Gh0u1L5/WechatSpellbook/wiki/快速上手)
 * 教程
-  - Plugin架构与使用
-  - Hooker架构与使用
-  - Mirror反射集合
-  - 混淆与自动适配
+  - [Plugin架构与使用](https://github.com/Gh0u1L5/WechatSpellbook/wiki/Plugin架构与使用)
+  - [Hooker架构与使用](https://github.com/Gh0u1L5/WechatSpellbook/wiki/Hooker架构与使用)
+  - [Mirror反射集合](https://github.com/Gh0u1L5/WechatSpellbook/wiki/Mirror反射集合)
+  - [混淆与自动适配](https://github.com/Gh0u1L5/WechatSpellbook/wiki/混淆与自动适配)
 * 逆向技巧
-  - 常见逆向工具
-  - 调试输出
-  - 堆栈跟踪
-  - Support库
+  - [常见逆向工具](https://github.com/Gh0u1L5/WechatSpellbook/wiki/常见逆向工具)
+  - [调试输出](https://github.com/Gh0u1L5/WechatSpellbook/wiki/调试输出)
+  - [堆栈跟踪](https://github.com/Gh0u1L5/WechatSpellbook/wiki/堆栈跟踪)
+  - [Support库](https://github.com/Gh0u1L5/WechatSpellbook/wiki/Support库)
