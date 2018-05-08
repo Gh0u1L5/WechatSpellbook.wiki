@@ -2,7 +2,7 @@
 * [快速上手](https://github.com/Gh0u1L5/WechatSpellbook/wiki/快速上手)
 * 开发教程
   - [事件机制](https://github.com/Gh0u1L5/WechatSpellbook/wiki/事件机制)
-  - Mirror反射集合
+  - 反射集合
   - 混淆与自动适配
 * 逆向技巧
   - 常见逆向工具
