@@ -19,9 +19,9 @@ Xposed作为一款久负盛名的DIY框架，其主要功能就是让使用者�
 
 这段代码的前四个参数都是用来定位到某个具体的方法的，具体来说，就是在UrlUtilities这个类里面寻找一个名叫"isHttpOrHttps"的函数。因为Java语言中存在“函数重载”这个特性，同名的函数可能不止一个，所以又提供了一个```String::class.java```来指明我们要找的函数只有一个参数，其类型为String。
 
-而最后的参数``` object ： XC_MethodHook（） { ... }```就是实际注入的代码了，这个```XC_MethodHook```类提供了两个函数供你填入代码，分别是"beforeHookedMethod"和"afterHookedMethod"，其字面意义就是”在目标函数调用前执行的代码“和”在目标函数调用后执行的代码“。它们都只有一个参数，类型为[MethodHookParam](https://api.xposed.info/reference/de/robv/android/xposed/XC_MethodHook.MethodHookParam.html)。
+而最后的参数``` object ： XC_MethodHook（） { ... }```就是实际注入的代码了，这个```XC_MethodHook```类提供了两个函数供你填入代码，分别是"beforeHookedMethod"和"afterHookedMethod"，其字面意义就是”在目标函数调用前执行的代码“和”在目标函数调用后执行的代码“。
 
-这个MethodHookParam的成员变量名(如args, thisObject)和方法名（如setResult/getResult）非常直白，基本是一看就懂的，就不多做赘述了。
+这两个回调函数都只有一个参数，类型为[MethodHookParam](https://api.xposed.info/reference/de/robv/android/xposed/XC_MethodHook.MethodHookParam.html)。这个MethodHookParam的成员变量名(如args, thisObject)和方法名（如setResult/getResult）非常直白，基本是一看就懂的，就不多做赘述了。
 
 ## Spellbook的事件机制
 正如前面所讲的，Xposed所提供的接口，是一套非常泛用，但是使用起来不太友好的接口。用户需要自己去确认参数在args数组里的位置、不停地写代码完成this对象、参数、返回值等各个变量的类型转换。想要为类似微信的大型应用写Xposed插件的话，就需要先花大量的时间逆向或者查阅不知道什么年代的过时资料，然后摸着石头过河去调用Xposed接口实现各种功能。
