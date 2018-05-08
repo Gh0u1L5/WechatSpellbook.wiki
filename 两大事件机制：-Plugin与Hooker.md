@@ -17,7 +17,7 @@ Xposed作为一款久负盛名的DIY框架，其主要功能就是让使用者�
     })
 ```
 
-这段代码的前四个参数都是用来定位到某个具体的方法的，具体来说，就是在"org.chromium.chrome.browser.util.UrlUtilities"这个类里面寻找一个名叫"isHttpOrHttps"的函数，这个函数只有一个类型为String的参数。
+这段代码的前四个参数都是用来定位到某个具体的方法的，具体来说，就是在UrlUtilities这个类里面寻找一个名叫"isHttpOrHttps"的函数，这个函数只有一个类型为String的参数。
 
 而最后的参数``` object ： XC_MethodHook（） { ... }```就是实际注入的代码了，这个```XC_MethodHook```类提供了两个函数供你填入代码，分别是"beforeHookedMethod"和"afterHookedMethod"，其字面意义就是”在目标函数调用前执行的代码“和”在目标函数调用后执行的代码“。它们都只有一个参数，类型为[MethodHookParam](https://api.xposed.info/reference/de/robv/android/xposed/XC_MethodHook.MethodHookParam.html)，它的成员变量名(如args, thisObject)和方法名（如setResult/getResult）都非常直白，基本是一看就懂的。
 
