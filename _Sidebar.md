@@ -1,8 +1,7 @@
 * [简介](https://github.com/Gh0u1L5/WechatSpellbook/wiki/Home)
 * [快速上手](https://github.com/Gh0u1L5/WechatSpellbook/wiki/快速上手)
 * 教程
-  - Plugin架构与使用
-  - Hooker架构与使用
+  - [事件机制](https://github.com/Gh0u1L5/WechatSpellbook/wiki/事件机制)
   - Mirror反射集合
   - 混淆与自动适配
 * 逆向技巧
